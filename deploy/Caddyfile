@@ -1,0 +1,16 @@
+# Replace domain in ELENQ_DOMAIN; Caddy manages TLS after DNS points here.
+{$ELENQ_DOMAIN} {
+    @images path /api/v1/media/analyze /api/v1/media/generate
+    request_body @images {
+        max_size 6MB
+    }
+    @ordinary not path /api/v1/media/analyze /api/v1/media/generate
+    request_body @ordinary {
+        max_size 256KB
+    }
+    reverse_proxy 127.0.0.1:8080 {
+        header_up X-Forwarded-Proto {scheme}
+        header_up X-Forwarded-Host {host}
+        header_up X-Forwarded-For {remote_host}
+    }
+}

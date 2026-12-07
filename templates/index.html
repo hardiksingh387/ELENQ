@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="elenq-csrf-token" content="{{ csrf_token }}">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELENQ — Intelligence, examined.</title>
+<meta name="description" content="{{ seo.description }}">
+<meta name="robots" content="{{ 'index, follow' if seo.indexable else 'noindex, nofollow' }}">
+<meta property="og:title" content="ELENQ — Intelligence, examined.">
+<meta property="og:description" content="{{ seo.description }}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+{% if seo.canonical %}<link rel="canonical" href="{{ seo.canonical }}"><meta property="og:url" content="{{ seo.canonical }}">{% endif %}
+<script type="application/ld+json" nonce="{{ csp_nonce }}">{{ seo.schema|tojson }}</script>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=1.7">
+<link rel="stylesheet" href="{{ url_for('static', filename='account.css') }}?v=1.7">
+<link rel="stylesheet" href="{{ url_for('static', filename='product.css') }}?v=1.7">
+<link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}?v=1.7">
+<script src="{{ url_for('static', filename='vendor/marked.umd.js') }}" defer></script>
+<script src="{{ url_for('static', filename='vendor/purify.min.js') }}" defer></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vendor/katex.min.css') }}">
+<script src="{{ url_for('static', filename='vendor/katex.min.js') }}" defer></script>
+<script src="{{ url_for('static', filename='account.js') }}?v=1.6" defer></script>
+<script src="{{ url_for('static', filename='app.js') }}?v=1.6" defer></script>
+<script src="{{ url_for('static', filename='studio.js') }}?v=1.6" defer></script>
+<script src="{{ url_for('static', filename='accessibility.js') }}?v=1.6" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-name">ELENQ</div>
+        <div class="brand-tagline">Intelligence, examined.</div>
+    </div>
+
+    <div class="top-actions">
+        <button id="themeToggle" class="ghost-button theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+            <span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-text">Dark</span>
+        </button>
+        <button id="newChatButton" class="ghost-button" type="button">
+            New chat
+        </button>
+
+        <div class="prototype-badge">
+            <span></span>
+            Prototype
+        </div>
+    </div>
+</header>
+
+<main id="conversation" class="conversation">
+    <section id="welcome" class="welcome">
+        <div class="welcome-eyebrow">ADAPTIVE AI VERIFICATION</div>
+
+        <h1>
+            Ask once.
+            <span>Cross-examine the answer.</span>
+        </h1>
+
+        <p>
+            ELENQ chooses the level of verification. Council selects 3–5 models
+            when available, challenges their answers, preserves disagreement,
+            and separates model consensus from external evidence.
+        </p>
+
+        <div class="examples">
+            <button class="example"
+                data-question="How does ELENQ work and what are its different functions? Guide me as a new user.">
+                Guide me on ELENQ
+            </button>
+
+            <button class="example"
+                data-question="Compare C and Python for a large banking application. Debate performance, security, maintainability and scalability.">
+                Compare architectures
+            </button>
+
+            <button class="example"
+                data-question="Explain pointers in C in a simple first-semester B.Tech way.">
+                Explain a concept
+            </button>
+
+            <button class="example"
+                data-question="What is the latest RBI repo rate? Verify it with current evidence.">
+                Verify a current fact
+            </button>
+        </div>
+    </section>
+
+    <section id="messages" class="messages" aria-live="polite"></section>
+</main>
+
+<div class="composer-shell">
+    <div class="composer">
+        <div class="tool-row" aria-label="Additional tools">
+            <button id="attachImageButton" class="tool-button attach-button" type="button" aria-label="Attach an image"><span aria-hidden="true">+</span> Attach image</button>
+            <input id="attachmentFile" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+            <button class="tool-button" type="button" data-studio="analyze">Analyze image</button>
+            <button class="tool-button" type="button" data-studio="generate">Create image</button>
+            <button class="tool-button" type="button" data-studio="seo">SEO draft</button>
+        </div>
+        <section id="attachmentPreview" class="attachment-preview" aria-label="Attached image" hidden>
+            <img id="attachmentImage" alt="Attached image preview">
+            <div><strong id="attachmentName"></strong><p>Sent with your question to the configured image provider when you press Examine. Uploads are not stored; provider credits may apply.</p></div>
+            <button id="removeAttachment" class="ghost-button" type="button" aria-label="Remove attached image">×</button>
+        </section>
+        <p id="attachmentStatus" class="attachment-status" role="status" aria-live="polite" hidden></p>
+        <textarea
+            id="questionInput"
+            maxlength="8000"
+            aria-label="Question for ELENQ"
+            rows="1"
+            placeholder="Ask ELENQ anything..."
+            autocomplete="off"
+        ></textarea>
+
+        <div class="composer-footer">
+            <div class="composer-controls">
+                <label class="select-wrap">
+                    <span class="control-label">Route</span>
+                    <select id="routeSelect" class="compact-select">
+                        <option value="Auto">Auto</option>
+                        <option value="Direct">Direct</option>
+                        <option value="Review">Review</option>
+                        <option value="Council">Council</option>
+                        <option value="Deep Verify">Deep Verify</option>
+                    </select>
+                </label>
+
+                <label class="select-wrap">
+                    <span class="control-label">Agreement</span>
+                    <select id="targetSelect" class="compact-select">
+                        <option value="80">80% Fast</option>
+                        <option value="85" selected>85% Balanced</option>
+                        <option value="90">90% Thorough</option>
+                        <option value="95">95% Maximum Consensus</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="send-side">
+                <span class="send-hint">Shift + Enter for new line</span>
+
+                <button id="sendButton" class="send-button" type="button">
+                    Examine
+                    <span>→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-status" aria-label="Service status">
+        <span id="webStatus">Checking web access…</span>
+        <span id="usageStatus"></span>
+        <button type="button" id="localStatus" data-studio="local">Browser accelerator optional</button>
+    </div>
+    <div class="composer-note">
+        Model Agreement measures consensus, not guaranteed accuracy.
+    </div>
+</div>
+
+<div id="analysisOverlay" class="analysis-overlay" aria-hidden="true">
+    <div class="analysis-panel" role="dialog" aria-modal="true" aria-label="Response details">
+        <div class="analysis-header">
+            <div>
+                <div class="analysis-kicker">ELENQ COUNCIL</div>
+                <div class="analysis-title">Council Analysis</div>
+            </div>
+
+            <button
+                id="analysisClose"
+                class="analysis-close"
+                type="button"
+                aria-label="Close analysis"
+            >
+                ×
+            </button>
+        </div>
+
+        <div id="analysisBody" class="analysis-body"></div>
+    </div>
+</div>
+
+<dialog id="studioDialog" class="studio-dialog" aria-labelledby="studioTitle" aria-describedby="studioNote">
+    <div class="studio-heading"><h2 id="studioTitle">Image tools</h2><button id="studioClose" type="button" class="ghost-button" aria-label="Close tools">Close</button></div>
+    <p id="studioNote" class="studio-note"></p>
+    <form id="studioForm">
+        <div data-studio-section="analyze">
+            <label>Image<input id="studioFile" type="file" accept="image/png,image/jpeg,image/webp"></label>
+            <img id="studioPreview" alt="Selected image preview" hidden>
+        </div>
+        <label data-studio-section="analyze generate seo">Your prompt or page copy<textarea id="studioPrompt" maxlength="4000" rows="4"></textarea></label>
+        <label data-studio-section="generate" class="consent-label"><input id="studioConsent" type="checkbox">I understand image generation may use provider credits on my configured Gemini connection.</label>
+        <section data-studio-section="local">
+            <p id="localDetail" class="studio-note"></p><progress id="localProgress" max="1" value="0" aria-label="Local model download"></progress>
+            <div class="local-actions"><button id="localEnable" type="button" class="tool-button">Enable / Retry</button><button id="localDisable" type="button" class="tool-button">Pause local AI</button></div>
+        </section>
+        <p id="studioStatus" role="status" aria-live="polite"></p>
+        <button id="studioSubmit" class="send-button" type="submit">Analyze image</button>
+        <section id="seoOutput" hidden aria-label="Draft search metadata"><label>Page title<input id="seoTitle" readonly></label><label>Meta description<textarea id="seoDescription" rows="3" readonly></textarea></label></section>
+    </form>
+</dialog>
+</body>
+</html>

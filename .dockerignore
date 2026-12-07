@@ -1,0 +1,13 @@
+.env
+.env.*
+venv
+.venv
+.git
+__pycache__
+instance
+*.sqlite3*
+*.key
+*.log
+node_modules
+test-results
+work

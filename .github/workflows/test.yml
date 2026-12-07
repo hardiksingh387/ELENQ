@@ -1,0 +1,37 @@
+name: Offline regression
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements.txt
+      - run: python -m compileall -q .
+      - run: python run_tests.py
+      - run: node --check static/app.js && node --check static/account.js && node --check static/local_ai_worker.js
+      - run: node --check static/accessibility.js && node tests/frontend_unit.cjs && node tests/gpu_loader_test.cjs
+      - run: npm install --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Offline browser regression
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          python tests/browser_server.py > /tmp/elenq-browser.log 2>&1 &
+          mock_server=$!
+          trap 'kill "$mock_server"' EXIT
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:5097/health > /dev/null; then break; fi
+            sleep 1
+          done
+          node tests/browser_e2e.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-regression
+          path: test-results/

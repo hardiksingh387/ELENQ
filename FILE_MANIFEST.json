@@ -1,0 +1,822 @@
+{
+  "project": "C:\\Users\\HARDIK SINGH\\ELENQ",
+  "applied_at": "2026-10-01T17:02:32.158811+00:00",
+  "env_untouched": true,
+  "files": [
+    {
+      "file": ".dockerignore",
+      "sha256": "35cdaf5071a0ca7cb0a160f86f7c7f1da2c998722851b4fd31bcdd025857fc44",
+      "changed": false
+    },
+    {
+      "file": ".github/workflows/test.yml",
+      "sha256": "093dc9c93984765973d951084ff6bfcebd4be5d76e75e781eaec341370f61ecb",
+      "changed": true
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "7387e7b92cc64802dd81af2cd96497934aca8eb29724a201715d44b32b93a318",
+      "changed": false
+    },
+    {
+      "file": "API.md",
+      "sha256": "5cf3ffe10402db7c610c296ab0d1e0da633b7aa7720a99d69fb55fcd52f6f147",
+      "changed": true
+    },
+    {
+      "file": "Dockerfile",
+      "sha256": "3f1a6543ad303825aceff45fbb67a8ef4e6cd1a78ffe913de63f65c6ef375f4f",
+      "changed": false
+    },
+    {
+      "file": "FEATURE_VALIDATION.json",
+      "sha256": "a4c763b0c4dce0fb5066260f3646cf9c8b535bb79dd0136600fef02423bf334d",
+      "changed": true
+    },
+    {
+      "file": "GPU_NEWS_REPAIR.md",
+      "changed": true,
+      "sha256": "4f878136fc449f07647354b3e19e803adb9f52126b4a2b1bfb8facc6a60610e3"
+    },
+    {
+      "file": "LIVE_VALIDATION.json",
+      "sha256": "c10fcc5b8656c282917bf3a22850a4f8f54335d6a73ff4dbb7d244689e37bb56",
+      "changed": true
+    },
+    {
+      "file": "MODEL_CATALOG.md",
+      "sha256": "4f05f8f416ff96031b96924ebf1b6ba5cabc22068db910a77b05bdc49dee9736",
+      "changed": true
+    },
+    {
+      "file": "README.md",
+      "sha256": "72c78721bfd52512e6f639e6550ccf500364e7872b80e70b0e6cb4e3ef28fa68",
+      "changed": true
+    },
+    {
+      "file": "README_REPLACE.txt",
+      "sha256": "0a6e1769ca61be831dc7bdf6f200f56930739d5f3c113f91a1698efc9097566b",
+      "changed": false
+    },
+    {
+      "file": "README_SETUP.txt",
+      "sha256": "e3795db05ac6ed7df92039f351acbc3b4182e93ba90778cf8807cba589b255b0",
+      "changed": false
+    },
+    {
+      "file": "RUNBOOK.md",
+      "sha256": "5937b35019c5f613f78efea38f90e3c0febf0158235c7e239b1341ecdc7d2a3d",
+      "changed": true
+    },
+    {
+      "file": "RUNTIME_RECOVERY.md",
+      "changed": true,
+      "sha256": "97be3dce21563dba224f89a3496f5b85b79f3c977239c50c0dcc3530f43576be"
+    },
+    {
+      "file": "RUNTIME_REPAIR.md",
+      "changed": true,
+      "sha256": "69437ecc84b87e89ff648283c7e0acf51ee4f0f5e3c01213e9b6b9adbedd6cc3"
+    },
+    {
+      "file": "TEST_MATRIX.md",
+      "sha256": "a8f735e560c9fc10233b4cce6fbb25b22a5363b99ff778ff1ca0a7b2cb9d100d",
+      "changed": true
+    },
+    {
+      "file": "VALIDATION.md",
+      "sha256": "b8f5c204c0fcf5657fd15ee514b97937edeb3c89be974e1207d62eed12567711",
+      "changed": true
+    },
+    {
+      "file": "WEB_IMAGE_REPAIR.md",
+      "changed": true,
+      "sha256": "a8feca999a76dd30c9ec5c4fd3855271b40f824b5d5dd994a77ae930148dff42"
+    },
+    {
+      "file": "agreement_engine.py",
+      "sha256": "f676160aac66935fff91344777bbfbd88e99b59de4368f59c19847f54ba6887b",
+      "changed": true
+    },
+    {
+      "file": "ai_models.py",
+      "sha256": "1aad9cd2a6aae811255aef11a0d487e21fd12294049cb183e33a70e6e4c7049e",
+      "changed": true
+    },
+    {
+      "file": "app.py",
+      "sha256": "b86ec5c009d968a8136a37c90cf074c981528fd539b407bcf3bcdafd8bbe8a6e",
+      "changed": true
+    },
+    {
+      "file": "config.py",
+      "sha256": "5ccbe479362bfaf8c8800557d399654db1fe129d6309d75c3b10f35dcac49b87",
+      "changed": true
+    },
+    {
+      "file": "conversation.py",
+      "sha256": "38a3269bd14708e7cce784402b84b21f0f1f7787bb65df4302f8f330ed6747d9",
+      "changed": false
+    },
+    {
+      "file": "council.py",
+      "sha256": "34d7acfe10cf1839705c9eae19e5ad84ea240af627fea3e2e907bdda6fe39d0b",
+      "changed": true
+    },
+    {
+      "file": "credentials.py",
+      "sha256": "b535cb543d78979add6f75d568429f65d58fc83a831d6ddde7c264cbc6798b8f",
+      "changed": false
+    },
+    {
+      "file": "debate_engine.py",
+      "sha256": "c07d016811b4c5c373914d5a7b956e48ada4f470411dac5a135e9c4725eb3a0b",
+      "changed": false
+    },
+    {
+      "file": "deploy/Caddyfile",
+      "sha256": "e8ac0a896da5321464cec4745b3d98c2fd53dc27fa245b7cac1b4685eca1c138",
+      "changed": true
+    },
+    {
+      "file": "deploy/settings.example.json",
+      "sha256": "ed084267e380a0b08fadf808e4377fa7dfdb31d8de25a76089c362bbed6c9710",
+      "changed": true
+    },
+    {
+      "file": "diagnose_openrouter.py",
+      "sha256": "274de9e34ad6ae830b798d3989d44a39d836ec31beade534fe5ec3c229b3654d",
+      "changed": false
+    },
+    {
+      "file": "disagreement_engine.py",
+      "sha256": "de00dc34ce0779916651899be48b6d4a927776a3dd7514efc1c64ccd0ede4e6b",
+      "changed": false
+    },
+    {
+      "file": "entitlements.py",
+      "sha256": "0dfdda6486afdc819b5a31d07b4c9fb4477e32c95761c4aa77b552c9680a683d",
+      "changed": false
+    },
+    {
+      "file": "evidence_engine.py",
+      "sha256": "92d176183c9ef87ae14e627f5adff7bbb78dbfa50ddf50a0a5f94fa63a1cfde0",
+      "changed": true
+    },
+    {
+      "file": "gatekeeper.py",
+      "sha256": "e5909bcdc07dfc2947f22cf917d07b460de36d5cd8ca596bf779f0dc8022154f",
+      "changed": true
+    },
+    {
+      "file": "history_compression.py",
+      "sha256": "073f3bc8556fbda8de8758919c7e99c16bde1867986aaf7999c06080d5f555de",
+      "changed": false
+    },
+    {
+      "file": "local_runtime.py",
+      "changed": true,
+      "sha256": "c3db7a55bb10288a1e749ac1ff288b46f0b6f2322c28a3e5eb6a3b73a5f9ef04"
+    },
+    {
+      "file": "manage.py",
+      "sha256": "4db3f5c59f58b2f25108e879a446ead0a0d0d57dcc862dcfba7f7c4d06775480",
+      "changed": true
+    },
+    {
+      "file": "media_engine.py",
+      "sha256": "f6959b889422d7ac7fc88d24df405757f07996df4fec5d7f9227f6ac4d6c72cc",
+      "changed": true
+    },
+    {
+      "file": "media_store.py",
+      "sha256": "53ebc0ee959f2ce78b8d93547f7b2dd273a39a6660065a03e8126e23a23692df",
+      "changed": true
+    },
+    {
+      "file": "model_registry.py",
+      "sha256": "63e3f494399fc5ebb7ea71d2e8567fff817a5c77a6e49351b133ec9c1849d62f",
+      "changed": true
+    },
+    {
+      "file": "package.json",
+      "sha256": "aa20ce153bbf9728c4e3b0407e94dc2a136381faaa6b22fd608574fbfb4c877f",
+      "changed": false
+    },
+    {
+      "file": "product_routes.py",
+      "sha256": "58a8d1e8823d8ee673ec9703ae0c8388086695013cae75e031f234f46dce641c",
+      "changed": true
+    },
+    {
+      "file": "provider_manager.py",
+      "sha256": "7125047e1430f04a6703fb92f29e7ab3aab06a82478de9d0ef5a74b7be44b4c6",
+      "changed": true
+    },
+    {
+      "file": "public_search.py",
+      "changed": true,
+      "sha256": "7d2d31d2e63c716591dd29bd61240fbaaa77c0438c57113aeaaca4e58003da37"
+    },
+    {
+      "file": "public_web.py",
+      "changed": true,
+      "sha256": "1f1c6865a8a783a826e79f25456e035d62556c2216583345da3b3b6f2148ec88"
+    },
+    {
+      "file": "request_controller.py",
+      "sha256": "c37ac049dc6839c2d9cf25879d65bc9d1c590b7fbd6d35d217dfc4e16d618a13",
+      "changed": true
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "5868775f0a7bcc38b1560370d73f056b52937c18d330a8c99923e004c58971f8",
+      "changed": false
+    },
+    {
+      "file": "review_engine.py",
+      "sha256": "d6b591a94eef905813c878887af017f913cfc4dd553ceb96296f3dc3e55083cd",
+      "changed": false
+    },
+    {
+      "file": "run_tests.py",
+      "sha256": "fec2d8c1ccf0933fe24d5b849b5e95e5b1a92d0b20cd019f1d2a22fc397b9af1",
+      "changed": true
+    },
+    {
+      "file": "runtime_context.py",
+      "sha256": "00868ce830ccba2728f20433536552f640145290875e49dd914fadc8d536718b",
+      "changed": false
+    },
+    {
+      "file": "safety.py",
+      "sha256": "4649d497305dfdff08e9e78fcf99f0a04b97ac85ee0653e700c45eb1c594e1bc",
+      "changed": false
+    },
+    {
+      "file": "search_settings.py",
+      "sha256": "dac891e39718f09ac54af7bcdd37236883b5c5d2759d9695fac71c1d6d096297",
+      "changed": true
+    },
+    {
+      "file": "serve.py",
+      "sha256": "844484bd2cbe95e197c3dd7e066cab386ccfdc1404860c358d9419eca870ba8b",
+      "changed": true
+    },
+    {
+      "file": "speed_policy.py",
+      "sha256": "8046f31431b66c51450e8b23f9f54108f345f8bda9df32cf2df18ff0a31eadb3",
+      "changed": false
+    },
+    {
+      "file": "start.cmd",
+      "sha256": "55934dffe183464fa53d54320aa7f53a66c1c7b13763d87a3bfeedbec486fd77",
+      "changed": false
+    },
+    {
+      "file": "static/accessibility.js",
+      "sha256": "8a61ff39c23eecb2c62d3506c7b81f7904f9a3b85e5ad2179e1e33a7632e1f21",
+      "changed": false
+    },
+    {
+      "file": "static/account.css",
+      "sha256": "3a992ddfce1c91667692183ecff200eb6d35fe096fccd0fe1ac1476ecea037a1",
+      "changed": false
+    },
+    {
+      "file": "static/account.js",
+      "sha256": "32de51510903266de0cf9f40b95b266aa9fc083c64a4183578c2560106c21b30",
+      "changed": true
+    },
+    {
+      "file": "static/app.js",
+      "sha256": "64d7db2a37f50516f598239c2772cf2a308f83b7ccc218323f0efb3f250eaf18",
+      "changed": true
+    },
+    {
+      "file": "static/browser_smoke.js",
+      "sha256": "79cfedb3f646b6abc286ae366e686028c009760f5bdd05e49a18d596077ee423",
+      "changed": true
+    },
+    {
+      "file": "static/local_ai_worker.js",
+      "sha256": "a654ca6656178afed23f299652081dda3a6985b95e9eb781c2b3815cc1947b87",
+      "changed": true
+    },
+    {
+      "file": "static/product.css",
+      "sha256": "6bd4f198e1e8f48050603b376d8687e16d41adf3e4812806031c3d4ee844f07a",
+      "changed": true
+    },
+    {
+      "file": "static/studio.css",
+      "sha256": "73d0a4354b205f95e8a362afadd65206a9cc4d794cac95c5b567989882cb9248",
+      "changed": true
+    },
+    {
+      "file": "static/studio.js",
+      "sha256": "f3bbb5aac5aa38b9d5275d54bd118b7a3bc1212cd5d0539cb568284ddc59f40f",
+      "changed": true
+    },
+    {
+      "file": "static/style.css",
+      "sha256": "fdfd759ce552f80ab343e5aa0175798c787252a01e0c0d3d861c81f19734d1de",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/dompurify-LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_AMS-Regular.ttf",
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_AMS-Regular.woff",
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_AMS-Regular.woff2",
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Caligraphic-Bold.woff",
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Caligraphic-Regular.woff",
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Fraktur-Bold.ttf",
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Fraktur-Bold.woff",
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Fraktur-Bold.woff2",
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Fraktur-Regular.ttf",
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Fraktur-Regular.woff",
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Fraktur-Regular.woff2",
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Bold.ttf",
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Bold.woff",
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Bold.woff2",
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-BoldItalic.ttf",
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-BoldItalic.woff",
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-BoldItalic.woff2",
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Italic.ttf",
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Italic.woff",
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Italic.woff2",
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Regular.ttf",
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Regular.woff",
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Main-Regular.woff2",
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Math-BoldItalic.ttf",
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Math-BoldItalic.woff",
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Math-BoldItalic.woff2",
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Math-Italic.ttf",
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Math-Italic.woff",
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Math-Italic.woff2",
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Bold.ttf",
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Bold.woff",
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Bold.woff2",
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Italic.ttf",
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Italic.woff",
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Italic.woff2",
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Regular.ttf",
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Regular.woff",
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_SansSerif-Regular.woff2",
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Script-Regular.ttf",
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Script-Regular.woff",
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Script-Regular.woff2",
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size1-Regular.ttf",
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size1-Regular.woff",
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size1-Regular.woff2",
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size2-Regular.ttf",
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size2-Regular.woff",
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size2-Regular.woff2",
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size3-Regular.ttf",
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size3-Regular.woff",
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size3-Regular.woff2",
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size4-Regular.ttf",
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size4-Regular.woff",
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Size4-Regular.woff2",
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Typewriter-Regular.ttf",
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Typewriter-Regular.woff",
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/fonts/KaTeX_Typewriter-Regular.woff2",
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/katex-LICENSE.txt",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/katex.min.css",
+      "sha256": "50d9c78e03da144a021001b7de679133355179bcb06fd11e9e309223056a03dd",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/katex.min.js",
+      "sha256": "10a91b479cd927446ceb60409fb0d72b5d0d05eaf446c9e52fafd64058c84540",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/manifest.json",
+      "sha256": "6eec9133167ecd461b489826a339f1ffa49f8a074ca2891ed12a20d872e24f1e",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/marked-LICENSE.txt",
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/marked.umd.js",
+      "sha256": "21568877a938d2c4e7d74e27f18e60da96bb73a68809610ca39216e1efebae62",
+      "changed": false
+    },
+    {
+      "file": "static/vendor/purify.min.js",
+      "sha256": "f263b05369e050fa175d4ecb9c9358eb4253602d510297adfb31df48b2f1c4d5",
+      "changed": false
+    },
+    {
+      "file": "storage.py",
+      "sha256": "43f87be97b5d88519ccb6d1cba2b0cdf16f73c0d146de4987598f012116a93b4",
+      "changed": true
+    },
+    {
+      "file": "synthesis_engine.py",
+      "sha256": "0dd7fe25f4eec29ffec047855ff7ea3e7bde1490026d2fa928dd52dcaf915eeb",
+      "changed": false
+    },
+    {
+      "file": "templates/index.html",
+      "sha256": "6280b3c98a75968da49b67f61a9e779242c1b24cebc44a2fcf6bd40301906c8b",
+      "changed": true
+    },
+    {
+      "file": "test_ai.py",
+      "sha256": "957de8dcd9c4c9a160cbdb3aeed60f2c78b9ba90ada16bc9c093f537edec0d58",
+      "changed": false
+    },
+    {
+      "file": "test_registry.py",
+      "sha256": "c03c5f44f3973741d9f95c564ba792f5f72310c886f2dee7d8ed2cab98d64c4f",
+      "changed": false
+    },
+    {
+      "file": "tests/account_recovery.cjs",
+      "changed": true,
+      "sha256": "214df6fddb85df181414d0bd038d7fc2a7f5a410800a0839edbe473c5b83a5e0"
+    },
+    {
+      "file": "tests/browser_e2e.cjs",
+      "sha256": "a7beff952ba0bb6af7049262ffaccea68f328244a61e09b7a1c585cdcaceddfe",
+      "changed": true
+    },
+    {
+      "file": "tests/browser_server.py",
+      "sha256": "8e0c6842b87958fbc0188daf7c6cf3aee2fcef4461d2efe81b919da5320fcc86",
+      "changed": true
+    },
+    {
+      "file": "tests/browser_smoke_runner.js",
+      "sha256": "6a7fb7126bc47b853930896c28273880e763516e87623178b3a4c06d4f7ce63c",
+      "changed": true
+    },
+    {
+      "file": "tests/frontend_unit.cjs",
+      "sha256": "d3a7d06fab5095e27ad87b360c6237912ac52a9b7eb15c47b82dce9037ce5537",
+      "changed": true
+    },
+    {
+      "file": "tests/gpu_loader_test.cjs",
+      "changed": true,
+      "sha256": "8f3a2d14f2673704b8215d033bcf5fe21dc8545618e6d21d6c49dfcee7f9f902"
+    },
+    {
+      "file": "tests/local_gpu_probe.py",
+      "changed": true,
+      "sha256": "c78c8f4a7b8bec1db2d9af5283dc5bb28388ba98c4317b4c3e0409f4737fe55c"
+    },
+    {
+      "file": "tests/test_analysis_recovery.py",
+      "changed": true,
+      "sha256": "ec8a26f5acd469e500567cc83292c7ccb5806b5b66622f558375ed86c7eca6b3"
+    },
+    {
+      "file": "tests/test_api.py",
+      "sha256": "4b87c43fbdf39ad4e1aa4dfda1a818d7f117b9eb1704f67993a28e2f2f7cd260",
+      "changed": true
+    },
+    {
+      "file": "tests/test_assistant_repairs.py",
+      "changed": true,
+      "sha256": "ac8dffd388ad5ee3ff7dc5f1fd7776124338ade1ab8d6020fa2347d3c8f2e3c0"
+    },
+    {
+      "file": "tests/test_compression.py",
+      "sha256": "6217615ac30c2fd5088357d1b3ef9ded391d54a4b9d981d2776170bfb79a8046",
+      "changed": false
+    },
+    {
+      "file": "tests/test_context_acceleration.py",
+      "changed": true,
+      "sha256": "c1a6cc042aed482f67756a21b8c08c7443b65a5cac6e558a38b424aca0adea60"
+    },
+    {
+      "file": "tests/test_council.py",
+      "sha256": "0cdcd3e366be30e8cf7560d7e9245a8088b3909255f026aaad1ae876841a9678",
+      "changed": true
+    },
+    {
+      "file": "tests/test_council_scaling.py",
+      "sha256": "b0f1b5e8ddad4af93bbc77ea067f87acddef3b122b1e7e486ec1f2187696c71c",
+      "changed": true
+    },
+    {
+      "file": "tests/test_evidence.py",
+      "sha256": "67f968c7ff4f2136d6783ac724f09253ed2c05a18bd7e6692a970f9a56d892e0",
+      "changed": false
+    },
+    {
+      "file": "tests/test_gatekeeper.py",
+      "changed": true,
+      "sha256": "9ef203b81ce56b4dc518a86b71fd1395b066540f3dad2af6b04bce4afaa5a12d"
+    },
+    {
+      "file": "tests/test_live_contracts.py",
+      "sha256": "5c325f79900e3cf57cc313d460589617e895a57dd4e5660c10d9e4388fb9d463",
+      "changed": true
+    },
+    {
+      "file": "tests/test_media.py",
+      "sha256": "c20a7863a5a1c3a24b30ca4c9fa81f90be390fe035ee839721625136a3a86a69",
+      "changed": true
+    },
+    {
+      "file": "tests/test_product_api.py",
+      "sha256": "da60717b8850e267db252aa4add831748364f95d2838777564cdab9a2689371c",
+      "changed": true
+    },
+    {
+      "file": "tests/test_providers.py",
+      "sha256": "0f77fd57b9b36e84d91294b2f81b84a723eefeaa2bae374467bbcf483aa4904b",
+      "changed": true
+    },
+    {
+      "file": "tests/test_public_search.py",
+      "changed": true,
+      "sha256": "716282167450ebebd3d5feaa3359b56951e0be54bb2ec5576991e707199ed01b"
+    },
+    {
+      "file": "tests/test_redirect_news.py",
+      "changed": true,
+      "sha256": "82f59f71e4adea6be4e5aa0a52884704956679741015d6111998aa5b8e4fb9f7"
+    },
+    {
+      "file": "tests/test_runtime_limits.py",
+      "changed": true,
+      "sha256": "85550a8861626b6ce9c8515cfcc42d220bebadb7097faaaeffd42408b7ffac6f"
+    },
+    {
+      "file": "tests/test_search_fallback.py",
+      "sha256": "b47a3b99dc173766739184412b0fe290603b1c4a7b7e6b9b9c069f6e734b0b3b",
+      "changed": true
+    },
+    {
+      "file": "tests/test_vision_reserves.py",
+      "changed": true,
+      "sha256": "eb21683fc5abc210735afb803466089ff1c3acd80dc386ebc1c58d293ad97215"
+    },
+    {
+      "file": "tests/test_web_vision.py",
+      "changed": true,
+      "sha256": "6ae29af280e3b6aafa7161f56554ccdf8053b415d4c7885c7520f40ec6efdd22"
+    }
+  ]
+}
