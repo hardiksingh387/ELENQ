@@ -39,7 +39,8 @@ def create_app(test_config=None):
     production = os.getenv("ELENQ_ENV", "development") == "production"
     app.config.update(MAX_CONTENT_LENGTH=262144, PRODUCTION=production,
         DATABASE=os.getenv("ELENQ_DATABASE_PATH",str(ROOT / "instance" / "elenq.sqlite3")),
-        REQUIRE_LOGIN=production, CREDENTIAL_KEY=os.getenv("ELENQ_CREDENTIAL_KEY", ""),
+        REQUIRE_LOGIN=os.getenv("ELENQ_REQUIRE_LOGIN", "true" if production else "false").strip().lower() in ("1", "true", "yes", "on"),
+        CREDENTIAL_KEY=os.getenv("ELENQ_CREDENTIAL_KEY", ""),
         ALLOW_SHARED_PROVIDERS=os.getenv("ELENQ_ALLOW_SHARED_PROVIDERS", "false" if production else "true").lower() in ("1","true","yes","on"),
         ALLOWED_HOSTS=os.getenv("ELENQ_ALLOWED_HOSTS","localhost,127.0.0.1,[::1]").split(","))
     if test_config:
