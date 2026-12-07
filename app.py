@@ -126,7 +126,8 @@ def create_app(test_config=None):
             origin = request.headers.get("Origin")
             if origin:
                 parsed = urlsplit(origin)
-                if parsed.scheme != request.scheme or parsed.netloc.lower() != request.host.lower():
+                scheme_ok = (parsed.scheme == request.scheme) or (app.config["PRODUCTION"] and parsed.scheme == "https")
+                if not scheme_ok or parsed.netloc.lower() != request.host.lower():
                     return error("Cross-origin writes are not allowed.",403)
             if request.headers.get("Sec-Fetch-Site") == "cross-site":
                 return error("Cross-site writes are not allowed.",403)
