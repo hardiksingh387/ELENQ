@@ -431,6 +431,8 @@ def generate_image(prompt, deadline, *, confirmed=False):
                "generationConfig": {"responseModalities": ["TEXT", "IMAGE"], "candidateCount": 1, "maxOutputTokens": 4096}}
     result = _post(model, payload, deadline, "image_generation")
     if not result.get("success"):
+        if result.get("error_kind") in ("model_rate_limit", "daily_quota"):
+            result = {**result, "error": "Gemini free-tier image generation is currently rate-limited or requires billing access on the API key. You can connect your own Gemini key in Account / Chats."}
         return result
     parts, reason = _candidate(result["data"])
     if reason != "STOP":

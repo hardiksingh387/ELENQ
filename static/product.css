@@ -545,3 +545,92 @@ button:disabled{opacity:.5;cursor:wait}
 :root[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
     background: rgba(219, 39, 119, 0.4) !important;
 }
+
+@media (max-width: 640px) {
+    .topbar {
+        padding: 10px 12px !important;
+        gap: 8px !important;
+    }
+    .brand-tagline {
+        display: none !important;
+    }
+    .top-actions {
+        gap: 6px !important;
+    }
+    .top-actions .ghost-button {
+        padding: 6px 9px !important;
+        font-size: 12px !important;
+    }
+    .conversation {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+        padding-bottom: 290px !important;
+        scroll-padding-bottom: 290px !important;
+    }
+    .welcome {
+        padding-top: 8px !important;
+        padding-bottom: 16px !important;
+    }
+    .composer-shell {
+        padding: 6px 10px 8px !important;
+    }
+    .composer {
+        padding: 10px !important;
+        border-radius: 16px !important;
+    }
+    .tool-row {
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        gap: 6px !important;
+        padding-bottom: 2px !important;
+        scrollbar-width: none !important;
+    }
+    .tool-row::-webkit-scrollbar {
+        display: none !important;
+    }
+    .tool-button {
+        flex: 0 0 auto !important;
+        padding: 5px 10px !important;
+        font-size: 11.5px !important;
+        white-space: nowrap !important;
+    }
+    .composer textarea {
+        min-height: 36px !important;
+        font-size: 14px !important;
+    }
+    .composer-footer {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+        margin-top: 6px !important;
+    }
+    .composer-controls {
+        display: flex !important;
+        width: 100% !important;
+        gap: 6px !important;
+    }
+    .select-wrap {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 4px 8px !important;
+    }
+    .select-wrap select {
+        width: 100% !important;
+        font-size: 12px !important;
+    }
+    .composer-actions {
+        width: 100% !important;
+    }
+    .composer-actions .shortcut-hint {
+        display: none !important;
+    }
+    .examine-button, #examineButton {
+        width: 100% !important;
+        justify-content: center !important;
+        padding: 9px 14px !important;
+    }
+    .status-bar, .disclaimer {
+        font-size: 11px !important;
+        gap: 4px !important;
+    }
+}

@@ -91,7 +91,11 @@ def classify_query(question, history, route_override="Auto"):
     real_world_fact = bool(re.search(
         r"\b(?:aktu|cbse|icse|ugc|aicte|nta|jee|neet|gate|upsc|ssc|"
         r"ceo|founder|chairman|director|governor|chancellor|headquarter\w*|"
-        r"release date|fee structure|cutoff|gdp|repo rate|tax slab|gst|income tax|scholarship)\b", q)) and not bool(
+        r"release date|fee structure|cutoff|gdp|repo rate|tax slab|gst|income tax|scholarship|"
+        r"2024|2025|2026|2027|nowadays|these days)\b", q)) or bool(re.search(
+        r"\b(?:best|top|recommend(?:ed)?|worth buying|review of)\b.{0,40}\b(?:laptop|phone|mobile|gpu|cpu|camera|tablet|watch|framework|library|tool|app|ai model|llm|course|college|exam)\b", q)) or bool(re.search(
+        r"\b(?:is|are|was|were|will|should)\b.{0,40}\b(?:banned|legal|illegal|available|free|released|launched|updated|deprecated|worth it)\b", q))
+    real_world_fact = real_world_fact and not bool(
         re.search(r"\b(?:define|definition|rewrite|proofread|write (?:a |an )?(?:poem|story|fictional))\b", q))
     capability_query = bool(re.search(
         r"^(?:can|could|do|does|are|is|will|how do)\s+(?:you|elenq|it|this app)\b", q)) and not bool(
