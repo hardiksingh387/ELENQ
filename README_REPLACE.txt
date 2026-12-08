@@ -1,1 +1,0 @@
-The integrated files are applied directly to this project. Preserve .env, existing virtual environments and instance data. See README.md, RUNBOOK.md, API.md and TEST_MATRIX.md. Do not mix old Council, provider or frontend implementations with this revision.
