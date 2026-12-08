@@ -225,6 +225,16 @@
         }
     });
     dialog.addEventListener('cancel',event=>{if(busy)event.preventDefault();});
+    const mobileToolsToggle = document.getElementById('mobileToolsToggle');
+    if (mobileToolsToggle) {
+        mobileToolsToggle.addEventListener('click', () => {
+            const composer = mobileToolsToggle.closest('.composer');
+            if (!composer) return;
+            const open = composer.classList.toggle('tools-open');
+            mobileToolsToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            mobileToolsToggle.textContent = open ? '×' : '+';
+        });
+    }
     localStatus();capabilities();
     window.addEventListener('elenq-load-chat',()=>capabilities());
     window.addEventListener('elenq-response',()=>capabilities());
