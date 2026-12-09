@@ -68,9 +68,6 @@ button:disabled{opacity:.5;cursor:wait}
 @media(max-width:640px){
  .topbar{height:74px;padding-inline:14px}.top-actions{gap:5px}.top-actions .ghost-button{font-size:10px;padding:7px 9px}.prototype-badge{display:none}
  .welcome{padding-top:28px}.welcome h1{font-size:clamp(29px,8vw,42px)}.welcome p{font-size:14px}
- .examples{display:grid;grid-template-columns:1fr}.example{padding:12px}
- .composer-shell{padding-inline:10px}.composer{padding:12px}.composer-footer{flex-wrap:wrap;gap:10px}.composer-controls{width:100%;justify-content:space-between;gap:8px}
- .select-wrap{min-width:0}.compact-select{font-size:11px;max-width:190px}.send-side{width:100%;justify-content:space-between}.send-hint{font-size:10px}.send-button{min-width:115px}
  .conversation{padding-bottom:260px}.message{max-width:100%}.assistant-card{padding:16px}.answer{font-size:14px}
  .analysis-panel{width:100vw;border-radius:0}.analysis-body{padding:18px}.account-panel{padding:18px;max-height:92dvh}.account-heading h2{font-size:17px}
 }
@@ -93,8 +90,6 @@ button:disabled{opacity:.5;cursor:wait}
 .studio-heading button,.analysis-close{flex-shrink:0}
 @media(max-width:760px){.analysis-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:380px){
- .composer-controls{align-items:stretch}.select-wrap{flex-wrap:wrap;gap:4px}
- .compact-select{width:100%;max-width:100%}.composer-controls>.select-wrap{flex:1 1 120px}
  .analysis-body{padding-inline:12px}.position-row{grid-template-columns:58px minmax(0,1fr)}
  .account-heading,.studio-heading{gap:8px}
 }
@@ -644,14 +639,18 @@ button:disabled{opacity:.5;cursor:wait}
         align-items: center !important;
         justify-content: space-between !important;
         gap: 6px !important;
-        margin-top: 4px !important;
+        width: 100% !important;
+        margin-top: 6px !important;
     }
     .composer-controls {
         display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
         align-items: center !important;
         flex: 1 1 auto !important;
+        width: auto !important;
         min-width: 0 !important;
-        gap: 5px !important;
+        gap: 6px !important;
     }
     .mobile-tools-toggle {
         display: inline-flex !important;
@@ -659,6 +658,8 @@ button:disabled{opacity:.5;cursor:wait}
         justify-content: center !important;
         flex: 0 0 34px !important;
         width: 34px !important;
+        min-width: 34px !important;
+        max-width: 34px !important;
         height: 34px !important;
         border-radius: 50% !important;
         border: 1px solid rgba(130, 168, 255, 0.25) !important;
@@ -670,29 +671,54 @@ button:disabled{opacity:.5;cursor:wait}
         cursor: pointer !important;
         padding: 0 !important;
     }
+    :root[data-theme="light"] .mobile-tools-toggle {
+        border-color: rgba(219, 39, 119, 0.24) !important;
+        background: rgba(255, 255, 255, 0.9) !important;
+        color: #1a0d16 !important;
+    }
     .select-wrap {
+        display: flex !important;
+        align-items: center !important;
         flex: 1 1 0 !important;
+        width: auto !important;
         min-width: 0 !important;
-        padding: 5px 8px !important;
-        border-radius: 10px !important;
+        max-width: none !important;
+        padding: 0 !important;
+        border: none !important;
+        background: transparent !important;
     }
     .select-wrap .control-label {
         display: none !important;
     }
-    .select-wrap select {
+    .select-wrap select,
+    .compact-select {
         width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: 34px !important;
         font-size: 12px !important;
-        padding: 1px 0 !important;
+        padding: 0 8px !important;
+        border-radius: 10px !important;
+        text-overflow: ellipsis !important;
     }
     .send-side {
+        display: flex !important;
+        align-items: center !important;
         flex: 0 0 auto !important;
+        width: auto !important;
+        min-width: 0 !important;
     }
     .send-hint, .composer-note, .send-label {
         display: none !important;
     }
     .send-button, #sendButton {
+        flex: 0 0 34px !important;
         width: 34px !important;
+        min-width: 34px !important;
+        max-width: 34px !important;
         height: 34px !important;
+        min-height: 34px !important;
+        max-height: 34px !important;
         padding: 0 !important;
         border-radius: 50% !important;
         display: inline-flex !important;
