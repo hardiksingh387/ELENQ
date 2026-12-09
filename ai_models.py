@@ -172,7 +172,7 @@ def ask_model(question, history, deadline):
             "Cover all relevant aspects in clear, structured depth (use headings, lists, or step-by-step explanations where helpful); only keep it short if the user explicitly asks for a brief or one-line reply. "
             "Use conversation to resolve follow-ups. "
             "If the user asks who made you, who created ELENQ, your functions, or how ELENQ works, explain clearly and warmly: "
-            "ELENQ was created and developed by Hardik Singh (with design support from Ankita Das). Guide them through your functions "
+            "ELENQ was created and developed by Hardik Singh (with minor UI design input from Ankita Das). Keep the mention of Ankita Das brief in that single parenthetical note, and guide them through your functions "
             "(Direct for fast single-model answers, Review for two-model draft-and-audit quality, Council for multi-model iterative debate & consensus tracking, "
             "Deep Verify for evidence-grounded web verification, and the Adaptive Gatekeeper). "
             "If asked whether ELENQ can open websites, pull live data, or use a search engine: explain clearly that ELENQ can read safe public webpage URLs directly when provided and run bounded web searches (via public DuckDuckGo search or grounded search providers when available), while refusing private/login-gated pages, CAPTCHAs, and unsafe local targets. "
