@@ -2718,7 +2718,7 @@ body.analysis-open {
 /* Visual theme and layout refinements */
 
 
-/* ---------- PAGE ---------- */
+/* Page */
 
 body {
     background:
@@ -2758,7 +2758,7 @@ body {
 
 
 
-/* ---------- TOP BRAND ---------- */
+/* Top Brand */
 
 .topbar {
     height: 76px;
@@ -2824,7 +2824,7 @@ body {
 
 
 
-/* ---------- WELCOME ---------- */
+/* Welcome */
 
 .welcome {
     max-width: 790px;
@@ -2879,7 +2879,7 @@ body {
 
 
 
-/* ---------- USER MESSAGE ---------- */
+/* User Message */
 
 .message {
     margin-bottom: 40px;
@@ -2929,7 +2929,7 @@ body {
 
 
 
-/* ---------- ASSISTANT RESPONSE ---------- */
+/* Assistant Response */
 
 .assistant-card {
     position: relative;
@@ -3002,7 +3002,7 @@ body {
 
 
 
-/* ---------- RESPONSE CHIPS ---------- */
+/* Response Chips */
 
 .response-meta {
     margin-bottom: 22px;
@@ -3080,7 +3080,7 @@ body {
 
 
 
-/* ---------- RESPONSE ACTION BUTTONS ---------- */
+/* Response Action Buttons */
 
 .response-actions {
     margin-top: 27px;
@@ -3180,7 +3180,7 @@ body {
 
 
 
-/* ---------- MODEL CALL INFO ---------- */
+/* Model Call Info */
 
 .model-line {
     margin-top: 14px;
@@ -3194,7 +3194,7 @@ body {
 
 
 
-/* ---------- THINKING STATE ---------- */
+/* Thinking State */
 
 .thinking {
     padding:
@@ -3221,7 +3221,7 @@ body {
 
 
 
-/* ---------- INPUT COMPOSER ---------- */
+/* Input Composer */
 
 .composer-shell {
     width:
@@ -3375,7 +3375,7 @@ body {
 
 
 
-/* ---------- FULL ANALYSIS WINDOW ---------- */
+/* Full Analysis Window */
 
 .analysis-overlay {
     background:
@@ -3453,7 +3453,7 @@ body {
 
 
 
-/* ---------- ANALYSIS STAT CARDS ---------- */
+/* Analysis Stat Cards */
 
 .analysis-stats {
     gap: 12px;
@@ -3494,7 +3494,7 @@ body {
 
 
 
-/* ---------- DEBATE ---------- */
+/* Debate */
 
 .round-card {
     padding: 18px;
@@ -3568,7 +3568,7 @@ body {
 
 
 
-/* ---------- TRAIL ---------- */
+/* Trail */
 
 .trail-row {
     padding: 12px 14px;
@@ -3598,7 +3598,7 @@ body {
 
 
 
-/* ---------- MOBILE ---------- */
+/* Mobile */
 
 @media (max-width: 760px) {
 

@@ -89,9 +89,7 @@ let conversationHistory = [];
 let isProcessing = false;
 
 
-/* ======================================================
-   BASIC HELPERS
-   ====================================================== */
+// Basic Helpers
 
 function escapeHTML(
     value
@@ -284,9 +282,7 @@ function scrollToBottom() {
 }
 
 
-/* ======================================================
-   HISTORY
-   ====================================================== */
+// History
 
 function historyStorageKey() {
     const userId = window.elenqAccount?.session?.user?.id;
@@ -376,9 +372,7 @@ function loadHistory() {
 }
 
 
-/* ======================================================
-   LOCAL WEBGPU AI
-   ====================================================== */
+// Local Webgpu Ai
 
 
 class LocalAIClient {
@@ -537,9 +531,7 @@ window.elenqLocalAI = {state:()=>localAI.snapshot(),enable:()=>localAI.retry(),d
     seo:text=>localAI.request("seo_draft",{text},20000)};
 
 
-/* ======================================================
-   MESSAGE UI
-   ====================================================== */
+// Message Ui
 
 function addUserMessage(
     text
@@ -655,9 +647,7 @@ function updateThinking(
 }
 
 
-/* ======================================================
-   RESPONSE META
-   ====================================================== */
+// Response Meta
 
 function metadataHTML(
     data
@@ -824,9 +814,7 @@ function metadataHTML(
 }
 
 
-/* ======================================================
-   RESPONSE BUTTONS
-   ====================================================== */
+// Response Buttons
 
 function getRounds(
     data
@@ -1091,9 +1079,7 @@ function showError(
 }
 
 
-/* ======================================================
-   ANALYSIS RENDERING
-   ====================================================== */
+// Analysis Rendering
 
 function renderClaimPositions(
     positions
@@ -2435,9 +2421,7 @@ function closeAnalysis() {
 }
 
 
-/* ======================================================
-   LOCAL COUNCIL LOOP
-   ====================================================== */
+// Local Council Loop
 
 
 async function runLocalCouncilAnalysis(localTask, shell) {
@@ -2503,9 +2487,7 @@ async function prepareHistory() {
     return {history, summary};
 }
 
-/* ======================================================
-   SEND MESSAGE
-   ====================================================== */
+// Send Message
 
 async function sendQuestion() {
     if (!isProcessing && window.elenqAttachments?.hasImage()) {
@@ -2681,9 +2663,7 @@ async function sendQuestion() {
 }
 
 
-/* ======================================================
-   RESTORE CHAT
-   ====================================================== */
+// Restore Chat
 
 function restoreConversation() {
 
@@ -2764,9 +2744,7 @@ function restoreConversation() {
 }
 
 
-/* ======================================================
-   EVENTS
-   ====================================================== */
+// Events
 
 input.addEventListener(
     "input",

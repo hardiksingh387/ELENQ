@@ -94,9 +94,7 @@ button:disabled{opacity:.5;cursor:wait}
  .account-heading,.studio-heading{gap:8px}
 }
 
-/* ========================================================
-   LIGHT MODE THEME (Refined Champagne Rose & Blush Quartz Palette)
-   ======================================================== */
+/* Light theme (Champagne Rose) */
 :root[data-theme="light"] {
     color-scheme: light;
     --muted: #845e71;
