@@ -226,13 +226,29 @@
     });
     dialog.addEventListener('cancel',event=>{if(busy)event.preventDefault();});
     const mobileToolsToggle = document.getElementById('mobileToolsToggle');
+    function closeToolsMenu() {
+        if (!composer) return;
+        composer.classList.remove('tools-open');
+        if (mobileToolsToggle) {
+            mobileToolsToggle.setAttribute('aria-expanded', 'false');
+            mobileToolsToggle.textContent = '+';
+        }
+    }
     if (mobileToolsToggle) {
-        mobileToolsToggle.addEventListener('click', () => {
-            const composer = mobileToolsToggle.closest('.composer');
+        mobileToolsToggle.addEventListener('click', event => {
+            event.stopPropagation();
             if (!composer) return;
             const open = composer.classList.toggle('tools-open');
             mobileToolsToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
             mobileToolsToggle.textContent = open ? '×' : '+';
+        });
+        document.querySelectorAll('.tool-row .tool-button').forEach(btn => {
+            btn.addEventListener('click', () => closeToolsMenu());
+        });
+        document.addEventListener('click', event => {
+            if (composer && composer.classList.contains('tools-open') && !composer.contains(event.target)) {
+                closeToolsMenu();
+            }
         });
     }
     localStatus();capabilities();

@@ -13,17 +13,17 @@
 <meta name="twitter:card" content="summary">
 {% if seo.canonical %}<link rel="canonical" href="{{ seo.canonical }}"><meta property="og:url" content="{{ seo.canonical }}">{% endif %}
 <script type="application/ld+json" nonce="{{ csp_nonce }}">{{ seo.schema|tojson }}</script>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2.3">
-<link rel="stylesheet" href="{{ url_for('static', filename='account.css') }}?v=2.3">
-<link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}?v=2.3">
-<link rel="stylesheet" href="{{ url_for('static', filename='product.css') }}?v=2.3">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2.4">
+<link rel="stylesheet" href="{{ url_for('static', filename='account.css') }}?v=2.4">
+<link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}?v=2.4">
+<link rel="stylesheet" href="{{ url_for('static', filename='product.css') }}?v=2.4">
 <script src="{{ url_for('static', filename='vendor/marked.umd.js') }}" defer></script>
 <script src="{{ url_for('static', filename='vendor/purify.min.js') }}" defer></script>
 <link rel="stylesheet" href="{{ url_for('static', filename='vendor/katex.min.css') }}">
 <script src="{{ url_for('static', filename='vendor/katex.min.js') }}" defer></script>
 <script src="{{ url_for('static', filename='account.js') }}?v=1.6" defer></script>
 <script src="{{ url_for('static', filename='app.js') }}?v=1.6" defer></script>
-<script src="{{ url_for('static', filename='studio.js') }}?v=2.0" defer></script>
+<script src="{{ url_for('static', filename='studio.js') }}?v=2.1" defer></script>
 <script src="{{ url_for('static', filename='accessibility.js') }}?v=1.6" defer></script>
 </head>
 <body>
@@ -46,38 +46,39 @@
 
 <main id="conversation" class="conversation">
     <section id="welcome" class="welcome">
-        <div class="welcome-eyebrow">MULTI-MODEL VERIFICATION</div>
-
         <h1>
             Ask once.
-            <span>Cross-examine the answer.</span>
+            <span>Verify across minds.</span>
         </h1>
 
         <p>
-            Instead of trusting a single model, ELENQ routes your question through
-            fast answers, adversarial review, or a live multi-model debate—keeping
-            disagreements and web evidence clearly separated.
+            Route fast questions directly, or spin up a multi-model council that
+            debates claims and checks live web sources.
         </p>
 
         <div class="examples">
             <button class="example"
-                data-question="How does ELENQ work and what are its different functions? Guide me as a new user.">
-                Guide me on ELENQ
-            </button>
-
-            <button class="example"
                 data-question="Compare C and Python for a large banking application. Debate performance, security, maintainability and scalability.">
-                Compare architectures
-            </button>
-
-            <button class="example"
-                data-question="Explain pointers in C in a simple first-semester B.Tech way.">
-                Explain a concept
+                <strong>Compare architectures</strong>
+                <span>C vs Python for banking systems</span>
             </button>
 
             <button class="example"
                 data-question="What is the latest RBI repo rate? Verify it with current evidence.">
-                Verify a current fact
+                <strong>Verify a current fact</strong>
+                <span>Check the latest RBI repo rate</span>
+            </button>
+
+            <button class="example"
+                data-question="Explain pointers in C in a simple first-semester B.Tech way.">
+                <strong>Explain a concept</strong>
+                <span>Pointers in C, step by step</span>
+            </button>
+
+            <button class="example"
+                data-question="How does ELENQ work and what are its different functions? Guide me as a new user.">
+                <strong>How ELENQ works</strong>
+                <span>Modes, debate &amp; evidence rules</span>
             </button>
         </div>
     </section>
@@ -87,12 +88,11 @@
 
 <div class="composer-shell">
     <div class="composer">
-        <div class="tool-row" aria-label="Additional tools">
-            <button id="attachImageButton" class="tool-button attach-button" type="button" aria-label="Attach an image"><span aria-hidden="true">+</span> Attach image</button>
+        <div class="tool-row" role="menu" aria-label="Additional tools">
+            <button id="attachImageButton" class="tool-button attach-button" type="button" role="menuitem" aria-label="Attach an image">Attach image</button>
             <input id="attachmentFile" type="file" accept="image/png,image/jpeg,image/webp" hidden>
-            <button class="tool-button" type="button" data-studio="analyze">Analyze image</button>
-            <button class="tool-button" type="button" data-studio="generate">Create image</button>
-            <button class="tool-button" type="button" data-studio="seo">SEO draft</button>
+            <button class="tool-button" type="button" role="menuitem" data-studio="generate">Create image</button>
+            <button class="tool-button" type="button" role="menuitem" data-studio="seo">SEO draft</button>
         </div>
         <section id="attachmentPreview" class="attachment-preview" aria-label="Attached image" hidden>
             <img id="attachmentImage" alt="Attached image preview">
