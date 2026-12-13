@@ -13,10 +13,10 @@
 <meta name="twitter:card" content="summary">
 {% if seo.canonical %}<link rel="canonical" href="{{ seo.canonical }}"><meta property="og:url" content="{{ seo.canonical }}">{% endif %}
 <script type="application/ld+json" nonce="{{ csp_nonce }}">{{ seo.schema|tojson }}</script>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2.2">
-<link rel="stylesheet" href="{{ url_for('static', filename='account.css') }}?v=2.2">
-<link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}?v=2.2">
-<link rel="stylesheet" href="{{ url_for('static', filename='product.css') }}?v=2.2">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2.3">
+<link rel="stylesheet" href="{{ url_for('static', filename='account.css') }}?v=2.3">
+<link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}?v=2.3">
+<link rel="stylesheet" href="{{ url_for('static', filename='product.css') }}?v=2.3">
 <script src="{{ url_for('static', filename='vendor/marked.umd.js') }}" defer></script>
 <script src="{{ url_for('static', filename='vendor/purify.min.js') }}" defer></script>
 <link rel="stylesheet" href="{{ url_for('static', filename='vendor/katex.min.css') }}">
@@ -41,17 +41,12 @@
         <button id="newChatButton" class="ghost-button" type="button">
             New chat
         </button>
-
-        <div class="prototype-badge">
-            <span></span>
-            Prototype
-        </div>
     </div>
 </header>
 
 <main id="conversation" class="conversation">
     <section id="welcome" class="welcome">
-        <div class="welcome-eyebrow">ADAPTIVE AI VERIFICATION</div>
+        <div class="welcome-eyebrow">MULTI-MODEL VERIFICATION</div>
 
         <h1>
             Ask once.
@@ -59,9 +54,9 @@
         </h1>
 
         <p>
-            ELENQ chooses the level of verification. Council selects 3–5 models
-            when available, challenges their answers, preserves disagreement,
-            and separates model consensus from external evidence.
+            Instead of trusting a single model, ELENQ routes your question through
+            fast answers, adversarial review, or a live multi-model debate—keeping
+            disagreements and web evidence clearly separated.
         </p>
 
         <div class="examples">
