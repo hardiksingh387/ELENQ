@@ -1,7 +1,7 @@
 import {runBrowserSmoke} from '/static/browser_smoke.js';
 const panel=document.createElement('aside');
 panel.setAttribute('aria-label','Offline regression runner');
-panel.style.cssText='position:fixed;top:8px;right:8px;z-index:10000;background:#102039;color:white;padding:12px;max-width:420px;max-height:70vh;overflow:auto;border:1px solid #6080a0';
+panel.style.cssText='position:fixed;top:74px;right:8px;z-index:10000;background:#102039;color:white;padding:12px;max-width:420px;max-height:70vh;overflow:auto;border:1px solid #6080a0';
 const button=document.createElement('button');button.textContent='Run offline browser checks';
 const output=document.createElement('pre');output.style.whiteSpace='pre-wrap';output.setAttribute('role','status');
 panel.append(button,output);document.body.append(panel);
