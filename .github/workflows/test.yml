@@ -1,5 +1,19 @@
 name: Offline regression
-on: [push, pull_request]
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.py'
+      - 'static/**'
+      - 'templates/**'
+      - 'tests/**'
+  pull_request:
+    paths:
+      - '**.py'
+      - 'static/**'
+      - 'templates/**'
+      - 'tests/**'
 jobs:
   test:
     runs-on: ubuntu-latest
